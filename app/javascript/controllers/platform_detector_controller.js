@@ -2,7 +2,7 @@ import { Controller } from "@hotwired/stimulus"
 
 // Connects to data-controller="platform-detector"
 export default class extends Controller {
-  static targets = ["mainButton", "mainText", "mainIcon", "windowsLink", "macosLink", "linuxLink"]
+  static targets = ["mainForm", "mainText", "mainIcon", "windowsLink", "macosLink", "linuxLink"]
 
   connect() {
     this.detectPlatform()
@@ -14,24 +14,24 @@ export default class extends Controller {
 
     let detectedOS = 'windows' // default
     let osName = 'Windows'
-    let downloadPath = '/downloads/windows'
+    let downloadPath = '/download/windows'
 
     // Detect macOS
     if (platform.includes('mac') || userAgent.includes('mac os')) {
       detectedOS = 'macos'
       osName = 'macOS'
-      downloadPath = '/downloads/macos'
+      downloadPath = '/download/macos'
     }
     // Detect Linux
     else if (platform.includes('linux') || userAgent.includes('linux')) {
       detectedOS = 'linux'
       osName = 'Linux'
-      downloadPath = '/downloads/linux'
+      downloadPath = '/download/linux'
     }
 
     // Update main button
     this.mainTextTarget.textContent = `Download for ${osName}`
-    this.mainButtonTarget.setAttribute('formaction', downloadPath)
+    this.mainFormTarget.setAttribute('action', downloadPath)
 
     // Update icon
     this.updateIcon(detectedOS)
