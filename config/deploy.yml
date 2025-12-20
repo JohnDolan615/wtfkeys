@@ -27,7 +27,7 @@ proxy:
 # Where you keep your container images.
 registry:
   # Alternatives: hub.docker.com / registry.digitalocean.com / ghcr.io / ...
-  server: ghcr
+  server: ghcr.io
 
   # Needed for authenticated registries.
   username: johndolan615

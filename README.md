@@ -2,7 +2,7 @@
 
 > Cross-platform keyboard layout auto-switcher
 
-![GitHub release](https://img.shields.io/github/v/release/johndolan615/wtfkey)
+![GitHub release](https://img.shields.io/github/v/release/JohnDolan615/wtfkeys)
 ![License](https://img.shields.io/badge/license-PolyForm%20NC-blue)
 
 ## Problem
@@ -26,18 +26,18 @@ WTFKey detects wrong layout and fixes it automatically — via popup or hotkey.
 
 ### Windows
 
-1. Download `wtfkey_windows_amd64.zip` from [Releases](https://github.com/johndolan615/wtfkey/releases)
+1. Download `wtfkey_windows_amd64.zip` from [Releases](https://github.com/JohnDolan615/wtfkeys/releases)
 2. Extract and run `wtfkey.exe`
 
 ### macOS
 
-1. Download `wtfkey_darwin_amd64.zip` from [Releases](https://github.com/johndolan615/wtfkey/releases)
+1. Download `wtfkey_darwin_amd64.zip` from [Releases](https://github.com/JohnDolan615/wtfkeys/releases)
 2. Extract and move to Applications
 3. Grant Accessibility permission: System Preferences → Security & Privacy → Privacy → Accessibility
 
 ### Linux
 
-1. Download `wtfkey_linux_amd64.zip` from [Releases](https://github.com/johndolan615/wtfkey/releases)
+1. Download `wtfkey_linux_amd64.zip` from [Releases](https://github.com/JohnDolan615/wtfkeys/releases)
 2. Extract and run `./wtfkey`
 
 ## Usage
@@ -98,4 +98,4 @@ Contributions welcome! Please read our contributing guidelines.
 ## Links
 
 - Website: https://wtfkey.com
-- Issues: https://github.com/johndolan615/wtfkey/issues
+- Issues: https://github.com/JohnDolan615/wtfkeys/issues
