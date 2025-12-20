@@ -1,0 +1,9 @@
+FROM fyneio/fyne-cross-images:linux
+
+RUN dpkg --add-architecture amd64 && \
+    apt-get update && apt-get install -y \
+    libxtst-dev:amd64 \
+    libxtst6:amd64 \
+    libx11-dev:amd64 \
+    libxkbfile-dev:amd64 \
+    && rm -rf /var/lib/apt/lists/*

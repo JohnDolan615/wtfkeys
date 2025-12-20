@@ -39,3 +39,9 @@
 
 # Ignore Kamal secrets
 /.kamal/secrets
+
+# Desktop build artifacts
+/desktop/fyne-cross/
+/desktop/*.zip
+/desktop/desktop
+/desktop/desktop.exe
