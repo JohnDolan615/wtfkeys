@@ -6,7 +6,7 @@ class DownloadsControllerTest < ActionDispatch::IntegrationTest
       post download_path("windows")
     end
 
-    assert_redirected_to "https://github.com/johndolan615/wtfkey/releases/latest/download/wtfkey_windows_amd64.zip"
+    assert_redirected_to "https://github.com/JohnDolan615/wtfkeys/releases/latest/download/wtfkey_windows_amd64.zip"
 
     # Verify download record
     download = Download.last
@@ -20,7 +20,7 @@ class DownloadsControllerTest < ActionDispatch::IntegrationTest
       post download_path("macos")
     end
 
-    assert_redirected_to "https://github.com/johndolan615/wtfkey/releases/latest/download/wtfkey_darwin_amd64.zip"
+    assert_redirected_to "https://github.com/JohnDolan615/wtfkeys/releases/latest/download/wtfkey_darwin_amd64.zip"
 
     # Verify download record
     download = Download.last
@@ -32,7 +32,7 @@ class DownloadsControllerTest < ActionDispatch::IntegrationTest
       post download_path("linux")
     end
 
-    assert_redirected_to "https://github.com/johndolan615/wtfkey/releases/latest/download/wtfkey_linux_amd64.zip"
+    assert_redirected_to "https://github.com/JohnDolan615/wtfkeys/releases/latest/download/wtfkey_linux_amd64.zip"
 
     # Verify download record
     download = Download.last

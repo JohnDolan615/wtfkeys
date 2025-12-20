@@ -277,8 +277,8 @@ func (sw *SettingsWindow) createAboutTab() fyne.CanvasObject {
 	))
 
 	linksCard := widget.NewCard("Links", "", container.NewVBox(
-		widget.NewHyperlink("GitHub Repository", parseURL("https://github.com/johndolan615/wtfkey")),
-		widget.NewHyperlink("Report Issue", parseURL("https://github.com/johndolan615/wtfkey/issues")),
+		widget.NewHyperlink("GitHub Repository", parseURL("https://github.com/JohnDolan615/wtfkeys")),
+		widget.NewHyperlink("Report Issue", parseURL("https://github.com/JohnDolan615/wtfkeys/issues")),
 	))
 
 	licenseCard := widget.NewCard("License", "", container.NewVBox(
