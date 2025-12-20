@@ -1,5 +1,5 @@
 class DownloadsController < ApplicationController
-  GITHUB_BASE = "https://github.com/johndolan615/wtfkey/releases/latest/download"
+  GITHUB_BASE = "https://github.com/JohnDolan615/wtfkeys/releases/latest/download"
 
   PLATFORM_FILES = {
     "windows" => "wtfkey_windows_amd64.zip",

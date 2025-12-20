@@ -55,8 +55,8 @@ changelog:
 
 release:
   github:
-    owner: johndolan615
-    name: wtfkey
+    owner: JohnDolan615
+    name: wtfkeys
   draft: false
   prerelease: auto
   name_template: "v{{.Version}}"
