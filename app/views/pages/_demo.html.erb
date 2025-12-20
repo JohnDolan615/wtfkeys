@@ -1,0 +1,168 @@
+<section class="py-24 bg-black">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">
+        <span class="gradient-text"><%= t('demo.title') %></span>
+      </h2>
+      <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+        <%= t('demo.subtitle') %>
+      </p>
+    </div>
+
+    <div class="max-w-4xl mx-auto">
+      <div class="glass-card rounded-2xl p-8 glow-hover">
+        <!-- Demo placeholder - can be replaced with actual GIF or video -->
+        <div class="aspect-video bg-gradient-to-br from-gray-900 to-black rounded-xl flex items-center justify-center relative overflow-hidden">
+          <!-- Animated background -->
+          <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-1/4 left-1/4 w-32 h-32 bg-neon rounded-full blur-3xl animate-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-32 h-32 bg-neon-light rounded-full blur-3xl animate-pulse delay-75"></div>
+          </div>
+
+          <!-- Demo content -->
+          <div class="relative z-10 text-center space-y-6 p-8">
+            <div class="text-6xl mb-4">
+              <span class="inline-block animate-bounce">⌨️</span>
+            </div>
+            <div class="space-y-3">
+              <p class="text-gray-400 text-lg"><%= t('demo.before') %></p>
+              <p class="text-3xl font-mono text-red-400">ghbdtn</p>
+              <div class="py-2">
+                <svg class="w-8 h-8 text-neon mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+              </div>
+              <p class="text-gray-400 text-lg"><%= t('demo.after') %></p>
+              <p class="text-3xl font-mono gradient-text font-bold">привет</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Caption -->
+        <div class="mt-6 text-center">
+          <p class="text-gray-300 text-lg">
+            <%= t('demo.type_instead') %> <code class="bg-gray-800 px-2 py-1 rounded text-red-400 font-mono">ghbdtn</code>
+            <%= t('demo.instead_of') %>
+            <code class="bg-gray-800 px-2 py-1 rounded gradient-text font-mono">привет</code>?
+            <br>
+            <span class="font-semibold text-white"><%= t('demo.detects_instantly') %></span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature Cards - Supabase-inspired style -->
+      <div class="grid md:grid-cols-3 gap-6 mt-12">
+        <!-- Instant Detection Card -->
+        <div class="group showcase-card rounded-2xl overflow-hidden border border-white/10 bg-gradient-to-b from-white/[0.03] to-transparent hover:border-emerald-500/30 transition-all duration-300">
+          <!-- Icon Showcase Area -->
+          <div class="h-32 bg-gradient-to-br from-gray-900/80 to-black flex items-center justify-center gap-4 relative overflow-hidden">
+            <!-- Background glow -->
+            <div class="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <!-- Tech icons -->
+            <div class="relative flex items-center gap-6">
+              <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-emerald-500/30 group-hover:bg-emerald-500/10 transition-all duration-300">
+                <svg class="w-6 h-6 text-gray-400 group-hover:text-emerald-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                </svg>
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-cyan-500/30 group-hover:bg-cyan-500/10 transition-all duration-300 delay-75">
+                <svg class="w-6 h-6 text-gray-400 group-hover:text-cyan-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-blue-500/30 group-hover:bg-blue-500/10 transition-all duration-300 delay-100">
+                <svg class="w-6 h-6 text-gray-400 group-hover:text-blue-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <!-- Content -->
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-white mb-2"><%= t('demo.instant_detection.title') %></h3>
+            <p class="text-gray-400 text-sm mb-4 leading-relaxed"><%= t('demo.instant_detection.description') %></p>
+            <%= link_to (I18n.locale == :ru ? localized_faq_path(locale: :ru, anchor: 'faq-usage') : faq_path(anchor: 'faq-usage')), class: "inline-flex items-center gap-2 text-sm text-gray-400 hover:text-emerald-400 transition-colors group/link" do %>
+              <span><%= t('demo.instant_detection.learn_more') %></span>
+              <svg class="w-4 h-4 transform group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            <% end %>
+          </div>
+        </div>
+
+        <!-- Smart Correction Card -->
+        <div class="group showcase-card rounded-2xl overflow-hidden border border-white/10 bg-gradient-to-b from-white/[0.03] to-transparent hover:border-cyan-500/30 transition-all duration-300">
+          <!-- Icon Showcase Area -->
+          <div class="h-32 bg-gradient-to-br from-gray-900/80 to-black flex items-center justify-center gap-4 relative overflow-hidden">
+            <!-- Background glow -->
+            <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <!-- Tech icons -->
+            <div class="relative flex items-center gap-6">
+              <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-emerald-500/30 group-hover:bg-emerald-500/10 transition-all duration-300">
+                <svg class="w-6 h-6 text-gray-400 group-hover:text-emerald-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/>
+                </svg>
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-cyan-500/30 group-hover:bg-cyan-500/10 transition-all duration-300 delay-75">
+                <svg class="w-6 h-6 text-gray-400 group-hover:text-cyan-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16m-7 6h7"/>
+                </svg>
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-blue-500/30 group-hover:bg-blue-500/10 transition-all duration-300 delay-100">
+                <svg class="w-6 h-6 text-gray-400 group-hover:text-blue-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <!-- Content -->
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-white mb-2"><%= t('demo.smart_correction.title') %></h3>
+            <p class="text-gray-400 text-sm mb-4 leading-relaxed"><%= t('demo.smart_correction.description') %></p>
+            <%= link_to (I18n.locale == :ru ? localized_faq_path(locale: :ru, anchor: 'faq-usage') : faq_path(anchor: 'faq-usage')), class: "inline-flex items-center gap-2 text-sm text-gray-400 hover:text-cyan-400 transition-colors group/link" do %>
+              <span><%= t('demo.smart_correction.learn_more') %></span>
+              <svg class="w-4 h-4 transform group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            <% end %>
+          </div>
+        </div>
+
+        <!-- Multi-Language Card -->
+        <div class="group showcase-card rounded-2xl overflow-hidden border border-white/10 bg-gradient-to-b from-white/[0.03] to-transparent hover:border-blue-500/30 transition-all duration-300">
+          <!-- Icon Showcase Area -->
+          <div class="h-32 bg-gradient-to-br from-gray-900/80 to-black flex items-center justify-center gap-4 relative overflow-hidden">
+            <!-- Background glow -->
+            <div class="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <!-- Language flags/icons -->
+            <div class="relative flex items-center gap-6">
+              <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-emerald-500/30 group-hover:bg-emerald-500/10 transition-all duration-300 text-xl font-bold text-gray-400 group-hover:text-emerald-400">
+                EN
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-cyan-500/30 group-hover:bg-cyan-500/10 transition-all duration-300 delay-75 text-xl font-bold text-gray-400 group-hover:text-cyan-400">
+                RU
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-blue-500/30 group-hover:bg-blue-500/10 transition-all duration-300 delay-100">
+                <svg class="w-6 h-6 text-gray-400 group-hover:text-blue-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <!-- Content -->
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-white mb-2"><%= t('demo.multi_language.title') %></h3>
+            <p class="text-gray-400 text-sm mb-4 leading-relaxed"><%= t('demo.multi_language.description') %></p>
+            <%= link_to (I18n.locale == :ru ? localized_faq_path(locale: :ru, anchor: 'faq-configuration') : faq_path(anchor: 'faq-configuration')), class: "inline-flex items-center gap-2 text-sm text-gray-400 hover:text-blue-400 transition-colors group/link" do %>
+              <span><%= t('demo.multi_language.learn_more') %></span>
+              <svg class="w-4 h-4 transform group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            <% end %>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

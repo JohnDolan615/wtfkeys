@@ -1,0 +1,204 @@
+en:
+  # Meta & SEO
+  meta:
+    title: "WTFKey - Cross-platform Keyboard Layout Auto-Switcher"
+    description: "Forgot to switch your keyboard layout? No problem. WTFKey detects and fixes keyboard layout mistakes in real-time."
+    keywords: "keyboard layout, auto-switcher, layout correction, multilingual typing, keyboard shortcuts"
+
+  # Navigation
+  nav:
+    changelog: "Changelog"
+    faq: "FAQ"
+    github: "GitHub"
+
+  # Language switcher
+  language:
+    switch: "Language"
+    en: "English"
+    ru: "Русский"
+
+  # Hero section
+  hero:
+    tagline: "Forgot to switch your keyboard layout? No problem."
+    subtitle: "Cross-platform keyboard layout auto-switcher"
+    downloaded_by: "Downloaded by"
+    developers_worldwide: "developers worldwide"
+
+  # Download section
+  download:
+    download_for: "Download for %{platform}"
+    windows: "Windows"
+    macos: "macOS"
+    linux: "Linux"
+    view_source: "View Source"
+
+  # Features section
+  features:
+    title: "Built for Developers"
+    subtitle: "Everything you need in a keyboard layout switcher. Nothing you don't."
+
+    cross_platform:
+      title: "Cross-Platform"
+      description: "Works seamlessly on Windows, macOS, and Linux. One tool, all platforms."
+
+    zero_telemetry:
+      title: "Zero Telemetry"
+      description: "Completely offline. No data collection, no tracking, no analytics."
+      badge: "OFFLINE MODE"
+
+    instant_detection:
+      title: "Instant Detection"
+      description: "Sub-10ms latency for layout detection. So fast, you won't even notice."
+
+    minimal_footprint:
+      title: "Minimal Footprint"
+      description: "Lightweight and efficient."
+      mb: "MB"
+      ram: "RAM"
+
+    configurable:
+      title: "Fully Configurable"
+      description: "Choose popup, hotkey, or automatic correction mode. Exclude apps, customize behavior."
+      config_comment: "# WTFKey configuration"
+
+    open_source:
+      title: "Open Source"
+      description: "MIT licensed. Full source code available for audit and contributions."
+      mit_license: "MIT License"
+      view_on_github: "View on GitHub"
+
+  # Demo / How It Works section
+  demo:
+    title: "How It Works"
+    subtitle: "Watch WTFKey automatically detect and fix keyboard layout mistakes in real-time"
+    before: "Before:"
+    after: "After:"
+    type_instead: "Type"
+    instead_of: "instead of"
+    detects_instantly: "WTFKey detects and fixes it instantly."
+
+    instant_detection:
+      title: "Instant Detection"
+      description: "Recognizes layout mistakes in under 10ms with intelligent pattern recognition algorithms."
+      learn_more: "Learn more"
+
+    smart_correction:
+      title: "Smart Correction"
+      description: "Choose between popup notifications, hotkey triggers, or fully automatic correction modes."
+      learn_more: "Learn more"
+
+    multi_language:
+      title: "Multi-Language"
+      description: "Supports English, Russian, Ukrainian, and more. Easily add custom language pairs."
+      learn_more: "Learn more"
+
+  # Recent Releases section
+  releases:
+    title: "Latest Releases"
+    subtitle: "Stay up to date with the newest features and improvements"
+    latest: "Latest"
+    view_full_changelog: "View Full Changelog"
+
+  # FAQ Preview section
+  faq_preview:
+    title: "Frequently Asked Questions"
+    subtitle: "Quick answers to common questions about WTFKey"
+    still_have_questions: "Still have questions?"
+    view_all: "View All FAQs"
+
+  # FAQ Page
+  faq:
+    title: "Frequently Asked Questions"
+    subtitle: "Everything you need to know about WTFKey"
+    still_have_questions: "Still have questions?"
+    community_help: "Join our community on GitHub or reach out directly for help"
+    back_to_home: "Back to Home"
+    github_discussions: "GitHub Discussions"
+
+    sections:
+      installation: "Installation"
+      usage: "Usage"
+      configuration: "Configuration"
+      security: "Security & Privacy"
+      help: "Additional Help"
+
+    questions:
+      # Installation
+      how_to_install:
+        question: "How do I install WTFKey?"
+        answer: "Download the installer for your platform from the homepage, run it, and follow the on-screen instructions. You'll need to grant keyboard monitoring permissions when prompted. WTFKey will start automatically and run in the background."
+
+      system_requirements:
+        question: "What are the system requirements?"
+        answer: "Windows 10 or later, macOS 11 (Big Sur) or later, or Linux (Ubuntu 20.04+, Fedora 35+, or equivalent). WTFKey requires ~10MB of disk space and uses less than 30MB of RAM."
+
+      admin_privileges:
+        question: "Do I need administrator/root privileges to install?"
+        answer: "On Windows and macOS, you'll need administrator privileges for the initial installation. On Linux, installation can be done in user space without root access, though some distributions may require sudo for system-wide installation."
+
+      # Usage
+      how_detection_works:
+        question: "How does WTFKey detect wrong keyboard layouts?"
+        answer: "WTFKey uses intelligent pattern recognition to detect when you've typed in the wrong keyboard layout. It analyzes character sequences and compares them against known layout mappings to identify mistakes in real-time with sub-10ms latency."
+
+      correction_modes:
+        question: "What are the different correction modes?"
+        answer: "WTFKey offers three modes: 1) Popup mode - shows a notification with the corrected text you can click to replace, 2) Hotkey mode - press a configured hotkey (default: Ctrl+Shift+Space) to convert the last typed word, 3) Auto mode - automatically replaces text as you type (experimental)."
+
+      switch_modes:
+        question: "How do I switch between correction modes?"
+        answer: "Right-click the WTFKey system tray icon and select Preferences. Choose your preferred correction mode from the dropdown menu. Changes take effect immediately without requiring a restart."
+
+      # Configuration
+      config_location:
+        question: "Where is the configuration file located?"
+        answer: "Windows: %APPDATA%/WTFKey/config.json | macOS: ~/Library/Application Support/WTFKey/config.json | Linux: ~/.config/wtfkey/config.json. You can edit this JSON file to customize WTFKey's behavior."
+
+      exclude_apps:
+        question: "How do I exclude specific applications?"
+        answer: "Open the config file and add application names or window titles to the 'excludedApps' array. For example: ['chrome.exe', 'Terminal', 'password-manager']. Wildcards (*) are supported. Changes are detected automatically."
+
+      add_languages:
+        question: "Can I add support for more language pairs?"
+        answer: "Yes! Edit the config file and add new language pairs under the 'layouts' section. Each pair needs a character mapping between the two keyboard layouts. Check our GitHub repository for community-contributed layouts you can copy."
+
+      # Security & Privacy
+      is_safe:
+        question: "Is WTFKey safe to use?"
+        answer: "Yes. WTFKey is open source (MIT license) and works completely offline. Your keystrokes are processed locally and never sent to any server. The source code is available on GitHub for full transparency and security audits."
+
+      telemetry:
+        question: "Does WTFKey collect any data or telemetry?"
+        answer: "Absolutely not. WTFKey has zero telemetry, no analytics, and no data collection of any kind. We don't track your usage, keystrokes, or any personal information. The only data we collect is anonymous download counts from our website."
+
+      permissions:
+        question: "What permissions does WTFKey need and why?"
+        answer: "WTFKey requires keyboard monitoring permissions to detect layout mistakes and accessibility permissions to perform text replacements. These permissions are necessary for core functionality and are only used locally on your machine."
+
+      license:
+        question: "What's the license?"
+        answer: "WTFKey is released under the MIT License. It's completely free and open source. You can use it, modify it, and distribute it without restrictions. Commercial use is also allowed."
+
+      # Additional Help
+      troubleshoot:
+        question: "WTFKey isn't working. How do I troubleshoot?"
+        answer: "First, check that WTFKey is running (look for the system tray icon). Verify you've granted all required permissions. Check the config file for syntax errors. Try restarting WTFKey. If issues persist, check our GitHub Issues page for known problems and solutions."
+
+      uninstall:
+        question: "How do I uninstall WTFKey?"
+        answer: "Windows: Use 'Add or Remove Programs' in Settings | macOS: Drag WTFKey from Applications to Trash, then remove ~/Library/Application Support/WTFKey | Linux: Use your package manager (apt remove wtfkey) or run the uninstall script from the installation directory."
+
+      report_bug:
+        question: "I found a bug. How do I report it?"
+        answer: "Please open an issue on our GitHub repository. Include your operating system, WTFKey version, keyboard layouts you're using, and detailed steps to reproduce the bug. Logs (if available) are also helpful. We appreciate all bug reports!"
+
+      contribute:
+        question: "Can I contribute to WTFKey?"
+        answer: "Absolutely! WTFKey is open source and we welcome contributions. Whether it's code, documentation, translations, bug reports, or feature requests - your help makes WTFKey better for everyone. Check out our GitHub repository to get started."
+
+  # Footer
+  footer:
+    github: "GitHub"
+    license: "PolyForm Noncommercial License"
+    copyright: "WTFKey. All rights reserved."
+    built_with: "Built with Rails %{rails_version} and Ruby %{ruby_version}"

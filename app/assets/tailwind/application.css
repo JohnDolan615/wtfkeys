@@ -1,0 +1,391 @@
+@import "tailwindcss";
+
+/* ========================================
+   GREEN & BLUE COLOR PALETTE
+   Primary: #10b981 (Emerald)
+   Secondary: #3b82f6 (Blue)
+   Accent: #06b6d4 (Cyan)
+   ======================================== */
+
+/* ========================================
+   DARK THEME (Default)
+   ======================================== */
+
+/* Aurora Background Effect */
+.hero-gradient {
+  background: linear-gradient(to bottom, #000 0%, #050505 100%);
+  position: relative;
+}
+
+/* Aurora Wave Layer 1 - Slow, bottom (Emerald) */
+.aurora-wave-1 {
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(16, 185, 129, 0.08) 30%,
+    rgba(16, 185, 129, 0.15) 50%,
+    rgba(6, 182, 212, 0.08) 70%,
+    transparent 100%
+  );
+  filter: blur(80px);
+  animation: aurora-flow-1 25s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Aurora Wave Layer 2 - Medium, middle (Cyan) */
+.aurora-wave-2 {
+  position: absolute;
+  top: -20%;
+  left: -30%;
+  width: 160%;
+  height: 120%;
+  background: linear-gradient(
+    160deg,
+    transparent 0%,
+    rgba(6, 182, 212, 0.06) 25%,
+    rgba(59, 130, 246, 0.1) 50%,
+    rgba(16, 185, 129, 0.06) 75%,
+    transparent 100%
+  );
+  filter: blur(100px);
+  animation: aurora-flow-2 18s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Aurora Wave Layer 3 - Fast, top highlight (Blue) */
+.aurora-wave-3 {
+  position: absolute;
+  top: -10%;
+  right: -20%;
+  width: 80%;
+  height: 60%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(59, 130, 246, 0.12) 0%,
+    rgba(6, 182, 212, 0.06) 40%,
+    transparent 70%
+  );
+  filter: blur(60px);
+  animation: aurora-flow-3 12s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes aurora-flow-1 {
+  0%, 100% {
+    transform: translateX(0) translateY(0) rotate(-3deg) scale(1);
+    opacity: 0.8;
+  }
+  25% {
+    transform: translateX(5%) translateY(-5%) rotate(-1deg) scale(1.05);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(10%) translateY(5%) rotate(2deg) scale(1.02);
+    opacity: 0.9;
+  }
+  75% {
+    transform: translateX(3%) translateY(-3%) rotate(0deg) scale(0.98);
+    opacity: 1;
+  }
+}
+
+@keyframes aurora-flow-2 {
+  0%, 100% {
+    transform: translateX(0) translateY(0) rotate(2deg);
+    opacity: 0.7;
+  }
+  33% {
+    transform: translateX(-8%) translateY(8%) rotate(-2deg);
+    opacity: 1;
+  }
+  66% {
+    transform: translateX(5%) translateY(-5%) rotate(3deg);
+    opacity: 0.8;
+  }
+}
+
+@keyframes aurora-flow-3 {
+  0%, 100% {
+    transform: translateX(0) translateY(0) scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateX(-10%) translateY(10%) scale(1.1);
+    opacity: 1;
+  }
+}
+
+/* Gradient Text - Emerald to Blue */
+.gradient-text {
+  background: linear-gradient(135deg, #10b981 0%, #06b6d4 50%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glassmorphism Card - Dark (with shadow) */
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3), 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Glow Effect - Emerald & Blue */
+.glow-hover {
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+.glow-hover:hover {
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.25), 0 0 60px rgba(59, 130, 246, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Gradient Button - Green to Blue */
+.btn-gradient {
+  background: linear-gradient(90deg, #10b981 0%, #3b82f6 100%);
+  transition: all 0.3s ease;
+  color: #fff;
+  font-weight: 600;
+}
+.btn-gradient:hover {
+  box-shadow: 0 0 25px rgba(16, 185, 129, 0.5), 0 0 50px rgba(59, 130, 246, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Custom emerald/blue color classes */
+.text-neon {
+  color: #10b981;
+}
+.text-neon-light {
+  color: #06b6d4;
+}
+.text-lime {
+  color: #3b82f6;
+}
+.bg-neon {
+  background-color: #10b981;
+}
+.bg-neon\/10 {
+  background-color: rgba(16, 185, 129, 0.1);
+}
+.bg-neon\/20 {
+  background-color: rgba(16, 185, 129, 0.2);
+}
+.border-neon\/30 {
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+/* Scroll Indicator Animation */
+.scroll-indicator {
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0) translateX(-50%);
+  }
+  40% {
+    transform: translateY(-10px) translateX(-50%);
+  }
+  60% {
+    transform: translateY(-5px) translateX(-50%);
+  }
+}
+
+/* ========================================
+   BENTO GRID LAYOUT
+   ======================================== */
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  grid-template-areas:
+    "cross-platform cross-platform zero-telemetry"
+    "cross-platform cross-platform zero-telemetry"
+    "instant-detect instant-detect minimal-footprint"
+    "configurable configurable minimal-footprint"
+    "open-source open-source open-source";
+}
+
+.bento-cross-platform { grid-area: cross-platform; }
+.bento-zero-telemetry { grid-area: zero-telemetry; }
+.bento-instant-detect { grid-area: instant-detect; }
+.bento-minimal-footprint { grid-area: minimal-footprint; }
+.bento-configurable { grid-area: configurable; }
+.bento-open-source { grid-area: open-source; }
+
+/* Responsive: Mobile - single column */
+@media (max-width: 768px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "cross-platform"
+      "zero-telemetry"
+      "instant-detect"
+      "minimal-footprint"
+      "configurable"
+      "open-source";
+  }
+}
+
+/* Responsive: Tablet - 2 columns */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "cross-platform cross-platform"
+      "zero-telemetry instant-detect"
+      "minimal-footprint configurable"
+      "open-source open-source";
+  }
+}
+
+/* ========================================
+   BENTO CARD VARIANTS
+   ======================================== */
+
+.bento-card {
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  position: relative;
+  padding: 2rem;
+}
+
+.bento-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(16, 185, 129, 0.06) 0%,
+    transparent 50%
+  );
+  pointer-events: none;
+}
+
+.bento-card-large {
+  min-height: 380px;
+}
+
+.bento-card-tall {
+  min-height: 380px;
+}
+
+.bento-card-wide {
+  min-height: 160px;
+}
+
+.bento-card-small {
+  min-height: 200px;
+}
+
+.bento-card-banner {
+  min-height: 100px;
+}
+
+/* ========================================
+   BENTO CARD ANIMATIONS
+   ======================================== */
+
+/* Platform Icons Float */
+@keyframes float-orbit {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-8px) rotate(2deg); }
+  50% { transform: translateY(-4px) rotate(-1deg); }
+  75% { transform: translateY(-12px) rotate(1deg); }
+}
+
+.platform-icon-float {
+  animation: float-orbit 6s ease-in-out infinite;
+}
+.platform-icon-float:nth-child(1) { animation-delay: 0s; }
+.platform-icon-float:nth-child(2) { animation-delay: 2s; }
+.platform-icon-float:nth-child(3) { animation-delay: 4s; }
+
+/* Telemetry Wave Pulse */
+@keyframes pulse-fade {
+  0% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 0.2; transform: scale(1.3); }
+  100% { opacity: 0; transform: scale(1.6); }
+}
+
+.telemetry-wave {
+  animation: pulse-fade 2.5s ease-out infinite;
+}
+.telemetry-wave:nth-child(1) { animation-delay: 0s; }
+.telemetry-wave:nth-child(2) { animation-delay: 0.5s; }
+.telemetry-wave:nth-child(3) { animation-delay: 1s; }
+
+/* Footprint Gauge Draw */
+@keyframes draw-circle {
+  from { stroke-dashoffset: 251; }
+  to { stroke-dashoffset: 25; }
+}
+
+.footprint-gauge {
+  stroke-dasharray: 251;
+  animation: draw-circle 2s ease-out forwards;
+}
+
+/* Terminal Cursor Blink */
+@keyframes cursor-blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.terminal-cursor {
+  animation: cursor-blink 1s step-end infinite;
+}
+
+/* Contribution Graph Pulse */
+@keyframes contribution-pulse {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 0.7; }
+}
+
+.contribution-square {
+  animation: contribution-pulse 3s ease-in-out infinite;
+}
+
+/* Latency Pulse Dot */
+@keyframes latency-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.5; }
+}
+
+.latency-dot {
+  animation: latency-pulse 1.5s ease-in-out infinite;
+}
+
+/* Text Transform Animation */
+@keyframes text-glow {
+  0%, 100% { text-shadow: 0 0 10px rgba(16, 185, 129, 0.5); }
+  50% { text-shadow: 0 0 20px rgba(16, 185, 129, 0.8), 0 0 30px rgba(6, 182, 212, 0.4); }
+}
+
+.text-glow-animation {
+  animation: text-glow 2s ease-in-out infinite;
+}
+
+/* ========================================
+   SHOWCASE CARDS (Supabase-inspired)
+   ======================================== */
+
+.showcase-card {
+  transition: all 0.3s ease;
+}
+
+.showcase-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+

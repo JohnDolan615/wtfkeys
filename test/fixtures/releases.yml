@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  version: "1.0.0"
+  changelog_md: |
+    ## 1.0.0 — Initial Release
+
+    - Keyboard layout detection
+    - Basic functionality
+  released_at: <%= 1.week.ago %>
+
+two:
+  version: "2.0.0"
+  changelog_md: |
+    ## 2.0.0 — Major Update
+
+    - New features
+    - Bug fixes
+  released_at: <%= 1.day.ago %>

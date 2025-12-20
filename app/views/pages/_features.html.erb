@@ -1,0 +1,22 @@
+<section class="py-24 bg-gradient-to-b from-black to-gray-950">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">
+        <span class="gradient-text"><%= t('features.title') %></span>
+      </h2>
+      <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+        <%= t('features.subtitle') %>
+      </p>
+    </div>
+
+    <!-- Bento Grid -->
+    <div class="bento-grid max-w-6xl mx-auto">
+      <%= render "pages/features/cross_platform_card" %>
+      <%= render "pages/features/zero_telemetry_card" %>
+      <%= render "pages/features/instant_detection_card" %>
+      <%= render "pages/features/minimal_footprint_card" %>
+      <%= render "pages/features/configurable_card" %>
+      <%= render "pages/features/open_source_card" %>
+    </div>
+  </div>
+</section>

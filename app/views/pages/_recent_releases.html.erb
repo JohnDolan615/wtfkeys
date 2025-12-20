@@ -1,0 +1,53 @@
+<% if @latest_releases&.any? %>
+  <section id="releases" class="py-24 bg-gradient-to-b from-gray-950 to-black">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          <span class="gradient-text">Latest Releases</span>
+        </h2>
+        <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+          Stay up to date with the newest features and improvements
+        </p>
+      </div>
+
+      <div class="max-w-4xl mx-auto space-y-6" data-testid="releases-list">
+        <% @latest_releases.each do |release| %>
+          <div class="glass-card rounded-2xl p-8 glow-hover">
+            <!-- Release header -->
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-6 pb-6 border-b border-white/10">
+              <div class="mb-4 md:mb-0">
+                <div class="flex items-center gap-3 mb-2">
+                  <span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm font-semibold bg-neon/20 border border-neon/30 gradient-text">
+                    v<%= release.version %>
+                  </span>
+                  <span class="text-xs text-gray-500 uppercase tracking-wider">Latest</span>
+                </div>
+              </div>
+
+              <time class="text-gray-400 text-sm" datetime="<%= release.released_at.iso8601 %>">
+                <%= release.released_at.strftime("%B %d, %Y") %>
+              </time>
+            </div>
+
+            <!-- Changelog content -->
+            <div class="prose prose-invert prose-sm max-w-none">
+              <div class="text-gray-300 leading-relaxed space-y-3">
+                <%= raw release.changelog_html %>
+              </div>
+            </div>
+          </div>
+        <% end %>
+      </div>
+
+      <!-- Link to full changelog -->
+      <div class="text-center mt-12">
+        <a href="#" class="inline-flex items-center gap-2 text-lg font-semibold gradient-text hover:opacity-80 transition-opacity">
+          <span>View Full Changelog</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+<% end %>

@@ -1,0 +1,188 @@
+ru:
+  meta:
+    title: "WTFKey - Кроссплатформенный автопереключатель раскладки клавиатуры"
+    description: "Забыл переключить раскладку? Не проблема. WTFKey определяет и исправляет ошибки раскладки клавиатуры в реальном времени."
+    keywords: "раскладка клавиатуры, автопереключатель, исправление раскладки, многоязычный набор, горячие клавиши"
+
+  nav:
+    changelog: "Обновления"
+    faq: "FAQ"
+    github: "GitHub"
+
+  language:
+    switch: "Язык"
+    en: "English"
+    ru: "Русский"
+
+  hero:
+    tagline: "Забыл переключить раскладку? Не проблема."
+    subtitle: "Кроссплатформенный автопереключатель раскладки клавиатуры"
+    downloaded_by: "Скачали"
+    developers_worldwide: "разработчиков по всему миру"
+
+  download:
+    download_for: "Скачать для %{platform}"
+    windows: "Windows"
+    macos: "macOS"
+    linux: "Linux"
+    view_source: "Исходный код"
+
+  features:
+    title: "Создано для разработчиков"
+    subtitle: "Всё, что нужно в переключателе раскладки. Ничего лишнего."
+
+    cross_platform:
+      title: "Кроссплатформенность"
+      description: "Работает на Windows, macOS и Linux. Один инструмент для всех платформ."
+
+    zero_telemetry:
+      title: "Без телеметрии"
+      description: "Полностью офлайн. Никакого сбора данных, отслеживания или аналитики."
+      badge: "ОФЛАЙН РЕЖИМ"
+
+    instant_detection:
+      title: "Мгновенное определение"
+      description: "Задержка менее 10мс для определения раскладки. Настолько быстро, что вы даже не заметите."
+
+    minimal_footprint:
+      title: "Минимальный размер"
+      description: "Лёгкий и эффективный."
+      mb: "МБ"
+      ram: "RAM"
+
+    configurable:
+      title: "Полная настройка"
+      description: "Выберите всплывающее окно, горячую клавишу или автоматический режим исправления. Исключайте приложения, настраивайте поведение."
+      config_comment: "# Конфигурация WTFKey"
+
+    open_source:
+      title: "Открытый исходный код"
+      description: "Лицензия MIT. Полный исходный код доступен для аудита и вклада."
+      mit_license: "Лицензия MIT"
+      view_on_github: "Смотреть на GitHub"
+
+  demo:
+    title: "Как это работает"
+    subtitle: "Смотрите, как WTFKey автоматически определяет и исправляет ошибки раскладки клавиатуры в реальном времени"
+    before: "До:"
+    after: "После:"
+    type_instead: "Набрали"
+    instead_of: "вместо"
+    detects_instantly: "WTFKey определяет и исправляет это мгновенно."
+
+    instant_detection:
+      title: "Мгновенное определение"
+      description: "Распознаёт ошибки раскладки менее чем за 10мс с помощью интеллектуальных алгоритмов распознавания образов."
+      learn_more: "Подробнее"
+
+    smart_correction:
+      title: "Умное исправление"
+      description: "Выбирайте между всплывающими уведомлениями, горячими клавишами или полностью автоматическим режимом исправления."
+      learn_more: "Подробнее"
+
+    multi_language:
+      title: "Мультиязычность"
+      description: "Поддерживает английский, русский, украинский и другие языки. Легко добавляйте собственные языковые пары."
+      learn_more: "Подробнее"
+
+  releases:
+    title: "Последние релизы"
+    subtitle: "Будьте в курсе новейших функций и улучшений"
+    latest: "Последний"
+    view_full_changelog: "Полная история изменений"
+
+  faq_preview:
+    title: "Часто задаваемые вопросы"
+    subtitle: "Быстрые ответы на распространённые вопросы о WTFKey"
+    still_have_questions: "Остались вопросы?"
+    view_all: "Все вопросы и ответы"
+
+  faq:
+    title: "Часто задаваемые вопросы"
+    subtitle: "Всё, что вам нужно знать о WTFKey"
+    still_have_questions: "Остались вопросы?"
+    community_help: "Присоединяйтесь к нашему сообществу на GitHub или обращайтесь за помощью напрямую"
+    back_to_home: "На главную"
+    github_discussions: "Обсуждения на GitHub"
+
+    sections:
+      installation: "Установка"
+      usage: "Использование"
+      configuration: "Настройка"
+      security: "Безопасность и конфиденциальность"
+      help: "Дополнительная помощь"
+
+    questions:
+      how_to_install:
+        question: "Как установить WTFKey?"
+        answer: "Скачайте установщик для вашей платформы с главной страницы, запустите его и следуйте инструкциям на экране."
+
+      system_requirements:
+        question: "Каковы системные требования?"
+        answer: "Windows 10 или новее, macOS 11 (Big Sur) или новее, либо Linux (Ubuntu 20.04+, Fedora 35+ или аналогичные)."
+
+      admin_privileges:
+        question: "Нужны ли права администратора для установки?"
+        answer: "На Windows и macOS потребуются права администратора для первоначальной установки."
+
+      how_detection_works:
+        question: "Как WTFKey определяет неправильную раскладку?"
+        answer: "WTFKey использует интеллектуальное распознавание образов для определения набора текста в неправильной раскладке."
+
+      correction_modes:
+        question: "Какие существуют режимы исправления?"
+        answer: "WTFKey предлагает три режима: всплывающий, горячих клавиш и автоматический."
+
+      switch_modes:
+        question: "Как переключаться между режимами исправления?"
+        answer: "Щёлкните правой кнопкой мыши по значку WTFKey в системном трее и выберите Настройки."
+
+      config_location:
+        question: "Где находится файл конфигурации?"
+        answer: "Windows: %APPDATA%/WTFKey/config.json | macOS: ~/Library/Application Support/WTFKey/config.json | Linux: ~/.config/wtfkey/config.json"
+
+      exclude_apps:
+        question: "Как исключить определённые приложения?"
+        answer: "Откройте файл конфигурации и добавьте имена приложений в массив 'excludedApps'."
+
+      add_languages:
+        question: "Можно ли добавить поддержку новых языковых пар?"
+        answer: "Да! Отредактируйте файл конфигурации и добавьте новые языковые пары в раздел 'layouts'."
+
+      is_safe:
+        question: "Безопасно ли использовать WTFKey?"
+        answer: "Да. WTFKey имеет открытый исходный код (лицензия MIT) и работает полностью офлайн."
+
+      telemetry:
+        question: "Собирает ли WTFKey какие-либо данные или телеметрию?"
+        answer: "Абсолютно нет. WTFKey не имеет телеметрии, аналитики и какого-либо сбора данных."
+
+      permissions:
+        question: "Какие разрешения нужны WTFKey и почему?"
+        answer: "WTFKey требует разрешения на мониторинг клавиатуры для определения ошибок раскладки."
+
+      license:
+        question: "Какая лицензия?"
+        answer: "WTFKey выпущен под лицензией MIT. Он полностью бесплатен и имеет открытый исходный код."
+
+      troubleshoot:
+        question: "WTFKey не работает. Как устранить неполадки?"
+        answer: "Сначала проверьте, что WTFKey запущен (ищите значок в системном трее)."
+
+      uninstall:
+        question: "Как удалить WTFKey?"
+        answer: "Windows: Используйте 'Установка и удаление программ' в Настройках."
+
+      report_bug:
+        question: "Я нашёл баг. Как сообщить о нём?"
+        answer: "Пожалуйста, откройте issue в нашем репозитории на GitHub."
+
+      contribute:
+        question: "Могу ли я внести вклад в WTFKey?"
+        answer: "Конечно! WTFKey имеет открытый исходный код, и мы приветствуем вклад."
+
+  footer:
+    github: "GitHub"
+    license: "Лицензия PolyForm Noncommercial"
+    copyright: "WTFKey. Все права защищены."
+    built_with: "Создано с Rails %{rails_version} и Ruby %{ruby_version}"

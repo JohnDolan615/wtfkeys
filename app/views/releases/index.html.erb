@@ -1,0 +1,55 @@
+<div class="w-full max-w-4xl mx-auto">
+  <!-- Page Header -->
+  <div class="mb-12 text-center">
+    <h1 class="text-5xl font-bold text-gray-900 mb-4">
+      Changelog
+    </h1>
+    <p class="text-xl text-gray-600">
+      See what's new in WTFKey
+    </p>
+  </div>
+
+  <!-- Releases List -->
+  <% if @releases.any? %>
+    <div class="space-y-6 mb-12">
+      <% @releases.each do |release| %>
+        <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+          <div class="flex justify-between items-start mb-4">
+            <h2 class="text-2xl font-semibold text-gray-900">
+              Version <%= release.version %>
+            </h2>
+            <time class="text-gray-500 text-sm" datetime="<%= release.released_at.iso8601 %>">
+              <%= release.released_at.strftime("%B %d, %Y") %>
+            </time>
+          </div>
+
+          <div class="prose prose-sm max-w-none text-gray-700">
+            <%= raw release.changelog_html %>
+          </div>
+        </div>
+      <% end %>
+    </div>
+  <% else %>
+    <!-- Empty State -->
+    <div class="text-center py-16 bg-gray-50 rounded-lg">
+      <div class="text-6xl mb-4">📋</div>
+      <h2 class="text-2xl font-semibold text-gray-900 mb-2">
+        No releases yet
+      </h2>
+      <p class="text-gray-600">
+        Check back soon for updates and new features!
+      </p>
+    </div>
+  <% end %>
+
+  <!-- CTA Back to Home -->
+  <div class="text-center bg-gray-50 rounded-lg p-8">
+    <h2 class="text-2xl font-semibold text-gray-900 mb-4">
+      Ready to get started?
+    </h2>
+    <p class="text-gray-600 mb-6">
+      Download WTFKey and start simplifying your keyboard workflow today.
+    </p>
+    <%= link_to "Back to Home", root_path, class: "inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-3 rounded-lg transition-colors" %>
+  </div>
+</div>

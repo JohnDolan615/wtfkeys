@@ -1,0 +1,49 @@
+<section class="py-24 bg-black">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">
+        <span class="gradient-text"><%= t('faq_preview.title') %></span>
+      </h2>
+      <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+        <%= t('faq_preview.subtitle') %>
+      </p>
+    </div>
+
+    <div class="max-w-3xl mx-auto space-y-4" data-controller="accordion">
+      <%= render "faq_item",
+          question: "How do I install WTFKey?",
+          answer: "Download the installer for your platform, run it, and follow the on-screen instructions. Grant keyboard monitoring permissions when prompted. WTFKey will start automatically and run in the background." %>
+
+      <%= render "faq_item",
+          question: "Is it safe to use?",
+          answer: "Absolutely. WTFKey is open source (MIT license), works completely offline, and collects zero telemetry. Your keystrokes never leave your machine. The source code is available on GitHub for full transparency and audit." %>
+
+      <%= render "faq_item",
+          question: "Where is the config file located?",
+          answer: "On Windows: %APPDATA%/WTFKey/config.json | On macOS: ~/Library/Application Support/WTFKey/config.json | On Linux: ~/.config/wtfkey/config.json. You can edit this file to customize behavior, excluded apps, and correction modes." %>
+
+      <%= render "faq_item",
+          question: "Can I add more language pairs?",
+          answer: "Yes! Edit the config file and add new language pairs under the 'layouts' section. Each pair needs a mapping of characters between the two keyboard layouts. Community-contributed layouts are available in our GitHub repository." %>
+
+      <%= render "faq_item",
+          question: "How do I exclude specific applications?",
+          answer: "Open the config file and add application names or window titles to the 'excludedApps' array. WTFKey will skip detection for these applications. Wildcards are supported for pattern matching." %>
+
+      <%= render "faq_item",
+          question: "What's the license?",
+          answer: "WTFKey is released under the MIT License. It's completely free and open source. You can use it, modify it, and distribute it without restrictions. Commercial use is also allowed." %>
+    </div>
+
+    <!-- Link to full FAQ page -->
+    <div class="text-center mt-12">
+      <p class="text-gray-400 mb-4"><%= t('faq_preview.still_have_questions') %></p>
+      <%= link_to faq_path, class: "inline-flex items-center gap-2 text-lg font-semibold gradient-text hover:opacity-80 transition-opacity" do %>
+        <span><%= t('faq_preview.view_all') %></span>
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+        </svg>
+      <% end %>
+    </div>
+  </div>
+</section>

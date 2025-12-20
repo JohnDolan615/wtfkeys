@@ -1,0 +1,40 @@
+<section class="hero-gradient min-h-screen -mt-24 flex flex-col items-center justify-center relative overflow-hidden">
+  <!-- Aurora wave background layers -->
+  <div class="aurora-wave-1"></div>
+  <div class="aurora-wave-2"></div>
+  <div class="aurora-wave-3"></div>
+
+  <div class="container mx-auto px-6 text-center relative z-10">
+    <!-- Main title -->
+    <h1 class="text-7xl md:text-8xl lg:text-9xl font-bold mb-6">
+      <span class="gradient-text">WTFKey</span>
+    </h1>
+
+    <!-- Tagline -->
+    <p class="text-2xl md:text-3xl lg:text-4xl text-gray-300 mb-4 font-medium">
+      <%= t('hero.tagline') %>
+    </p>
+
+    <!-- Subtitle -->
+    <p class="text-lg md:text-xl text-gray-400 mb-12 max-w-3xl mx-auto">
+      <%= t('hero.subtitle') %>
+    </p>
+
+    <!-- Download buttons -->
+    <%= render "download_buttons" %>
+
+    <!-- Download counter -->
+    <div class="mt-8 text-gray-400">
+      <span class="text-gray-500"><%= t('hero.downloaded_by') %></span>
+      <span class="text-2xl font-bold gradient-text mx-2"><%= number_with_delimiter(@download_count || 0) %></span>
+      <span class="text-gray-500"><%= t('hero.developers_worldwide') %></span>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 scroll-indicator">
+    <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+    </svg>
+  </div>
+</section>
