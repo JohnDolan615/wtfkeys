@@ -1,4 +1,6 @@
 class DownloadsController < ApplicationController
+  skip_before_action :verify_authenticity_token, only: [:create]
+
   GITHUB_BASE = "https://github.com/JohnDolan615/wtfkeys/releases/latest/download"
 
   PLATFORM_FILES = {
