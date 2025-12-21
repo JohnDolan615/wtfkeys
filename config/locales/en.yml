@@ -136,6 +136,10 @@ en:
         question: "Do I need administrator/root privileges to install?"
         answer: "On Windows and macOS, you'll need administrator privileges for the initial installation. On Linux, installation can be done in user space without root access, though some distributions may require sudo for system-wide installation."
 
+      macos_gatekeeper:
+        question: "macOS says it can't verify the app"
+        answer: "Since WTFKey isn't signed with an Apple Developer certificate, macOS blocks it by default. To open: Right-click the app → Open → click 'Open' in the dialog. Or go to System Settings → Privacy & Security → scroll down → click 'Open Anyway'."
+
       # Usage
       how_detection_works:
         question: "How does WTFKey detect wrong keyboard layouts?"
