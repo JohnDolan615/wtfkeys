@@ -54,7 +54,7 @@ jobs:
           cache-dependency-path: desktop/go.sum
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v4
+        uses: golangci/golangci-lint-action@v9
         with:
           version: latest
           working-directory: desktop
